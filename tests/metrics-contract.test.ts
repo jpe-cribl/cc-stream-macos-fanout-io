@@ -55,12 +55,12 @@ it("routes exec events to the starts pipeline without consuming them", () => {
   ]);
 });
 
-it("disables the default route so unmatched events are dropped", () => {
+it("enables the default route so unmatched events are dropped", () => {
   const { routes } = readYaml(join("default", "pipelines", "route.yml")) as {
     routes: Route[];
   };
   expect(routes.find((r) => r.id === "default")).toMatchObject({
-    disabled: true,
+    disabled: false,
   });
 });
 

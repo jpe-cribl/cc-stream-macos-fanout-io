@@ -49,8 +49,8 @@ make build       # .crbl artifact
   running total across windows.
 - `process_exec_starts` is non-final, so exec events continue to
   `process_app_checkins`, which consumes them.
-- The pack has no catch-all route. Events that match no route are not handled by
-  its pipelines.
+- The last route, `default`, is a catch-all. It drops every event that no
+  earlier route consumed.
 - The pack ships no sources and sets no destinations. Connections attach these
   routes by pipeline id.
 
