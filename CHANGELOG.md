@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/jpe-cribl/cc-stream-macos-fanout-io/compare/v0.2.0...v0.2.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* drop events that no pack route consumes ([#52](https://github.com/jpe-cribl/cc-stream-macos-fanout-io/issues/52)) ([e44c141](https://github.com/jpe-cribl/cc-stream-macos-fanout-io/commit/e44c141f1590b3df3afbadb3e86843f70ac75ae3))
+
 ## [0.2.0](https://github.com/jpe-cribl/cc-stream-macos-fanout-io/compare/v0.1.4...v0.2.0) (2026-11-02)
 
 
